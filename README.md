@@ -1,3 +1,7 @@
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070e18,50:f2a93b,100:7aa2c7&height=220&section=header&text=RAIL%20SAMANVAY&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=trains%20run%20on%20tracks.%20maintenance%20should%20not%20run%20on%20chaos.&descAlignY=60" alt="Rail Samanvay" /><br/><b>Trains run on tracks. Maintenance should not run on chaos. AI powered railway block planning for Indian Railways.</b><br/><br/><a href="https://oakawol.github.io/railsamanvaysih/"><img src="https://img.shields.io/badge/Live%20Demo-Open%20Rail%20Samanvay-f2a93b?style=for-the-badge" alt="Live demo" /></a><br/><br/><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/SIH-2025-7c3aed?style=flat-square" alt="SIH" /></div>
+
+---
+
 # Rail Samanvay: AI Powered Railway Block Planning
 
 > **Smart India Hackathon · Team SPIDER CODES · Problem Statement ID: 178452**
